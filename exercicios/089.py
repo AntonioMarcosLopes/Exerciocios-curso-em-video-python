@@ -12,4 +12,7 @@ for i in range(0, quantaluno):
     alunos.append(aluno[:])
     aluno.clear()
 
+
+for aluno in alunos:
+    print(aluno)
 print(alunos)
