@@ -7,10 +7,6 @@ from random import randint
 print('-='*20, 'PALPITES MEGA-SENA','-='*20)
 palpitequant = int(input('Quantos jogos serão feitos? '))
 
-# for i  in range(0, palpitequant):
-#     palpite = [randint(1, 61), randint(1, 61), randint(1, 61), randint(1, 61), randint(1, 61), randint(1, 61)]
-#     palpites.append(palpite[:])
-#     palpite.clear()
 for i in range(0, palpitequant):
     while True: 
         num = randint(1, 60)
